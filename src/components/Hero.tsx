@@ -17,7 +17,7 @@ const Hero = () => {
       className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20"
       style={{
         backgroundColor: '#0b2c2f',
-        backgroundImage: "url('/images/pattern.png')",
+        backgroundImage: "url('/images/pattern.webp')",
         backgroundRepeat: 'repeat',
         backgroundSize: 'auto'
       }}
